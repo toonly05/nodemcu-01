@@ -6,4 +6,15 @@
   - C++
   - Setup
   - Loop
+    - void loop() {
+    while (i > 0) {
+    digitalWrite(2, LOW);
+    delay(myDelay);
+    digitalWrite(2, HIGH);
+    delay(myDelay);
+    i--;
+    }
+    delay(2000);
+    i = 5;
+    }
   - IN/OUT
