@@ -5,9 +5,9 @@
 * Arduino
   - C++
   - Setup
-    - """void setup() {
+    - void setup() {
     pinMode(2, OUTPUT);
-    }"""
+    }
   - Loop
     - void loop() {
     while (i > 0) {
