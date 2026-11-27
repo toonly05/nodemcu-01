@@ -5,9 +5,9 @@
 * Arduino
   - C++
   - Setup
-    - void setup() {
+    - '''void setup() {
     pinMode(2, OUTPUT);
-    }
+    }'''
   - Loop
     - void loop() {
     while (i > 0) {
@@ -16,7 +16,7 @@
     digitalWrite(2, HIGH);
     delay(myDelay);
     i--;
-    }
+    
     delay(2000);
     i = 5;
     }
